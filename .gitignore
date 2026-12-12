@@ -1,3 +1,5 @@
 # ignorer l'environement virtual
 env/
 data/ pas bessoin de versionner la data
+.Rproj.user
+.Rproj.user/
