@@ -1,2 +1,3 @@
 # ignorer l'environement virtual
 env/
+data/ pas bessoin de versionner la data
