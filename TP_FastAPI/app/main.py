@@ -1,6 +1,7 @@
 # STEP 5 - main: create the application and plug in the router
 from fastapi import FastAPI
 
-app = FastAPI(title="Mini Library API")
+from app.routers import books
 
-# TODO: import the books router and add it with app.include_router(...)
+app = FastAPI(title="Mini Library API")
+app.include_router(books.router)

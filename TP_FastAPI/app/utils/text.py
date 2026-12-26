@@ -3,4 +3,4 @@ def clean_text(text: str) -> str:
     """Remove the spaces at both ends and the double spaces inside.
     "  Une   si longue lettre " -> "Une si longue lettre"
     """
-    pass  # TODO (hint: text.split() and " ".join(...))
+    return " ".join(text.split())

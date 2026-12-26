@@ -3,8 +3,10 @@ from pydantic import BaseModel
 
 
 class BookIn(BaseModel):      # what the client sends
-    pass                      # TODO: title (text), author (text), year (integer)
+    title: str
+    author: str
+    year: int
 
 
 class Book(BookIn):           # what the API returns: the same, plus an id
-    pass                      # TODO: id (integer)
+    id: int
